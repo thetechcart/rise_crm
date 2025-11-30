@@ -1,0 +1,16 @@
+CRITICAL - 2025-06-03 03:12:28 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method Mailbox\Models\Mailbox_emails_model::count_unread_emails
+[Method: GET, Route: dashboard/index/1]
+in SYSTEMPATH/Model.php on line 930.
+ 1 FCPATH/plugins/Mailbox/Helpers/mailbox_general_helper.php(99): CodeIgniter\Model->__call('count_unread_emails', [...])
+ 2 FCPATH/plugins/Mailbox/index.php(30): mailbox_count_unread_emails()
+ 3 APPPATH/ThirdParty/PHP-Hooks/php-hooks.php(202): {closure}([...])
+ 4 APPPATH/Libraries/Left_menu.php(260): Hooks->apply_filters('app_filter_staff_left_menu', [...])
+ 5 APPPATH/Libraries/Left_menu.php(603): App\Libraries\Left_menu->_get_sidebar_menu_items('default')
+ 6 APPPATH/Libraries/Template.php(17): App\Libraries\Left_menu->rander_left_menu()
+ 7 APPPATH/Controllers/Dashboard.php(42): App\Libraries\Template->rander('dashboards/custom_dashboards/view', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index('1')
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

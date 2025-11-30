@@ -1,0 +1,3 @@
+[13-Jun-2025 19:01:43 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 10284632 bytes) in /home1/thetevbm/crm1.thetechcart.com/system/Database/MySQLi/Connection.php on line 327
+[13-Jun-2025 19:03:03 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 10284632 bytes) in /home1/thetevbm/crm1.thetechcart.com/system/Database/MySQLi/Connection.php on line 327
+[13-Jun-2025 19:04:11 UTC] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 10284632 bytes) in /home1/thetevbm/crm1.thetechcart.com/system/Database/MySQLi/Connection.php on line 327
